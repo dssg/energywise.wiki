@@ -7,6 +7,13 @@ For this project, the required packages are:
 * Scipy:        0.12.0
 Running the script show_versions.py will display your currently installed versions.
 
+### Importing Conventions
+We use the following conventions for importing packages
+```python
+     import numpy as np
+     import matplotlib.pyplot as plt
+     import cPickle as pickle
+```
 ###  Pickling
 All pickled objects are in a pair, stored in a .pkl file.
 The pair contains the object as the first object, and a description (of type string) as the second.
