@@ -41,8 +41,8 @@ data, = pickle.load(open("all_my_buildings.pkl"))
 A "Building Record" is a dictionary with the following keys:
 * "bid": the building unique identifier. (int)
 * "sic": the SIC (Standard Industrial Classification) code.(int)
-* "desc": A description of the building's type, for example "Refrigerated Warehouse." (string)
-* "v_desc": A verbose description of the specific building, e.g., "The clock tower on 4th and Main." (string)
+* "btype": A description of the building's type, for example "Refrigerated Warehouse." (string)
+* "desc": A verbose description of the specific building, e.g., "The clock tower on 4th and Main." (string)
 * "times": The time stamps for which we have data for this building.
            Each entry is a Unix timestamp (number of seconds since epoch) in the UTC timezone.  (1-dimensional array of floats)
 * "temps": The temperatures in degrees Fahrenheit, in the same order as Times. (1-dimensional array of floats)
