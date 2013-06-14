@@ -39,7 +39,7 @@ data, = pickle.load(open("all_my_buildings.pkl"))
 
 ### Building Records
 A "Building Record" is a dictionary with the following keys:
-* "bid": the building unique identifier. (string)
+* "bid": the building unique identifier. (int)
 * "sic": the SIC (Standard Industrial Classification) code.(int)
 * "desc": A description of the building's type, for example "Refrigerated Warehouse." (string)
 * "v_desc": A verbose description of the specific building, e.g., "The clock tower on 4th and Main." (string)
