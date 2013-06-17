@@ -34,7 +34,7 @@ data, desc = pickle.load(open("all_my_buildings.pkl"))
 ```
 or the data to be loaded alone as
 ```python
-data, = pickle.load(open("all_my_buildings.pkl"))
+data,_ = pickle.load(open("all_my_buildings.pkl"))
 ```
 
 ### Building Records
