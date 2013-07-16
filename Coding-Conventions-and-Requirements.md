@@ -40,14 +40,24 @@ data,_ = pickle.load(open("all_my_buildings.pkl"))
 ### Building Records
 A "Building Record" is a dictionary with the following keys:
 * "bid": the building unique identifier. (int)
-* "sic": the SIC (Standard Industrial Classification) code.(int)
+* "naics": the NAICS code.(int) (Note: in previous versions, this was "sic", and corresponded with the SIC code of the building.)
 * "btype": A description of the building's type, for example "Refrigerated Warehouse." (string)
-* "desc": A verbose description of the specific building, e.g., "The clock tower on 4th and Main." (string)
 * "times": The time stamps for which we have data for this building.
            Each entry is a Unix timestamp (number of seconds since epoch) in the UTC timezone.  (1-dimensional array of floats)
-* "temps": The temperatures in degrees Fahrenheit, in the same order as Times. (1-dimensional array of floats)
-* "kwhs": The energy consumption (in kwh) of the building, in the same order as Times.
-
+* "temps": A tuple (pair).
+           First: The temperatures in degrees Fahrenheit, in the same order as Times. (1-dimensional array of floats)
+           Second: Flags indicating which temperatures are original data (as opposed to imputed). (1-dimensional array of booleans)
+* "kwhs": A tuple (pair).
+          First: The energy consumption (in kwh) of the building, in the same order as Times.
+          Second: Flags indicating which temperatures are original data (as opposed to imputed). (1-dimensional array of booleans)
 For example for a building record br, at time br["times"][15], the temperature was br["temps"][15] and the energy usage was br["kwhs"][15].
 
-As new data arrives, new keys will be added. 
+Example code to extract from a building record d:
+```python
+bid                  = d["bid"]
+sic                  = d["sic"]
+btype                = d["btype"]
+times                = d["times"]
+kwhs, kwhs_oriflag   = d["kwhs"]
+temps, temps_oriflag = d["temps"]
+```
