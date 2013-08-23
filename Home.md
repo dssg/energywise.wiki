@@ -9,7 +9,6 @@ Our project focuses on making business building more energy efficient. Specifica
 ### [Data] (./wiki/Data)
 ### [Methodology] (./wiki/Methodology)
 # Setup
-### [Energy Data Information and Tools](./wiki/Energy-Data-Information-and-Tools)
 ### [Coding Conventions and Requirements](./wiki/Coding-Conventions-and-Requirements)
 
 # Related work
