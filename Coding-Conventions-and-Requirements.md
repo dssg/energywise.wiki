@@ -1,3 +1,6 @@
+###  Python version:
+This project was developed on, and tested for python 2.7.2 (default, Jun 12 2011, 15:08:59) MSC v.1500 32 bit (Intel)
+
 ###  Library versions
 For this project, the required packages are:
 * scikit-learn: 0.13.1
