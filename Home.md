@@ -10,5 +10,3 @@ Our project focuses on making business building more energy efficient. Specifica
 ### [Methodology] (./wiki/Methodology)
 # Setup
 ### [Coding Conventions and Requirements](./wiki/Coding-Conventions-and-Requirements)
-
-# Related work
