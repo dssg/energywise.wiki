@@ -1,4 +1,4 @@
-Energywise is an analytics tool to make commercial building more energy efficient.
+**Energywise** is an analytics tool to make commercial building more energy efficient.
 
 This project of the 2013 [Data Science for Social Good](http://www.dssg.io) fellowship, in partnership with [Lawrence Berkeley National Laboratory](www.lbl.gov).
 
