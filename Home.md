@@ -6,4 +6,4 @@ Our project focuses on making commercial building more energy efficient. Specifi
 * [Data](./wiki/Data): building energy interval data
 * [Methodology](./wiki/Methodology): exploratory data analysis, outlier detection, anomaly detection
 * Results
-* [Coding conventions](./wiki/Coding-Conventions)
+* [Coding conventions](./wiki/Coding-Conventions): how we wrote our code
