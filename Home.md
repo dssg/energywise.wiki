@@ -6,7 +6,7 @@ Everyone wants to be more energy efficient, but it's hard to know how buildings 
 
 Typically these questions are answered by hiring experts to walk through your building and examine each system in depth, a time consuming and expensive process. 
 
-Our tool instead *analyzes a building's energy data* to answer these questions. It illuminates the relationship between a building's systems and its energy usage, allowing building owners to spot opportunities for retrofits and behavior change that can cut down on their energy consumption and save money.
+Our tool instead **analyzes a building's energy data** to answer these questions. It illuminates the relationship between a building's systems and its energy usage, allowing building owners to spot opportunities for retrofits and behavior change that can cut down on their energy consumption and save money.
 
 * [Problem](./wiki/Problem): reducing commercial building energy use
 * [Data](./wiki/Data): building energy interval data
