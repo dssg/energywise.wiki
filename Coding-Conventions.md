@@ -1,11 +1,19 @@
+###  Python version:
+This project was developed on, and tested for python 2.7.2 (default, Jun 12 2011, 15:08:59) MSC v.1500 32 bit (Intel)
+
 ###  Library versions
 For this project, the required packages are:
-* Scikit-learn: 0.13.1
-* Matplotlib:   1.2.1
+* scikit-learn: 0.13.1
+* matplotlib:   1.2.1
 * cPickle:      1.71
-* Numpy:        1.7.1
-* Scipy:        0.12.0
-Running the script show_versions.py will display your currently installed versions.
+* numpy:        1.7.1
+* scipy:        0.12.0
+* ephem:        3.7.5.1
+* dateutil:     1.5-mpl
+* csv:          1.0
+* pytz:         2012d-mpl
+
+Running the script versions.py will display your currently installed versions.
 
 ### Importing Conventions
 We use the following conventions for importing packages
@@ -61,3 +69,4 @@ times                = d["times"]
 kwhs, kwhs_oriflag   = d["kwhs"]
 temps, temps_oriflag = d["temps"]
 ```
+

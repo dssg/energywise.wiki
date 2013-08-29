@@ -1,0 +1,4 @@
+Investment in retrofitting a building to improve energy efficiency is very risky. Upgrading your AC system, or improving insulation will save electricity and thus lower your bill. However, making such changes has an initial cost, and it's difficult to accurately estimate the payback time. Typically, to investigate potential savings for a business building, experts are called in to inspect each electrical system. This is time consuming and expensive.
+
+Our tool aims to provide a quick, basically free assessment that lets the user (typically a building manager or chief engineer) understand how their actions affect their energy usage. Many actions are costly, such as upgrading a large electric system. Other, 'softer' actions also exist. For example, one can shut down some elevators during low-traffic times, adjust thermostats by a few degrees, or change automated lighting schedules.
+
