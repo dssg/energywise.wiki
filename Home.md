@@ -8,6 +8,6 @@ Typically these questions are answered by hiring experts to walk through your bu
 
 * [Problem](./wiki/Problem): reducing commercial building energy use
 * [Data](./wiki/Data): building energy interval data
-* [Methodology](./wiki/Methodology): what the tool does - exploratory data analysis, outlier detection, anomaly detection
+* [Methodology](./wiki/Methodology): how the tool works. exploratory data analysis, outlier detection, anomaly detection, peak prediction.
 * Results
 * [Coding conventions](./wiki/Coding-Conventions): how we wrote our code
