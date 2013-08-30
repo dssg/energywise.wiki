@@ -112,3 +112,53 @@ A heat map representing the distributions of changes in energy consumption by ho
 In the figure to the right, we observe significantly less variation after 3pm, indicating that the building may be winding down operations. The largest increases in hourly energy consumption are registered at 12-2am. We can also observe trending behaviour spanning multiple hours. For example, mornings typically register an increase in load, reflecting the increase in energy needed to maintain daily activities. 
 
 ![Load](img/seven.png)
+
+##Page 8-9
+###Outliers
+
+We identify six anomalous days and six anomalous weeks throughout the year using MAD (Mean Absolute Deviation) from the average day, after centering the data. The blue line indicates energy usage in kWhs, the red line indicates temperature over the same time period, and the dotted grey line indicates the estimated amount of sunlight that hits the building. We incorporate a double axis, showing energy consumption on the right, and temperature is shown on the left.
+
+The figure on the right shows the week in which the peak occurs. We observe that sunlight is correlated with the increased energy consumption peak, and the peak occurs during the day.  
+
+![Outliers](img/eight.png)
+
+##Page 10-13
+###Holidays
+
+These plots highlight the energy consumption during Federal holidays, as well as a day before and after. 
+
+It is important to isolate these days for a number of reasons. Firstly, they can provide an estimate for ‘phantom’ load, or baseline load of the building. Depending on what day the holidays occurs, weekend or weekday, it may also lead to deviations from the usual cyclical patterns registered throughout the year. When isolating outliers or peaks, it thus becomes important to differentiate between these anomalous behavior that can be explained, and those that have no simple explanation.
+
+![Holidays](img/ten.png)
+
+##Page 14
+###Peaks: Times in the top 1%   
+
+We identify the top nine hourly peaks in energy consumption, and show the relationship to sunlight and temperature.  
+
+In the example on the right, we see that the maximum energy consumption occurs at approximately 6am in the morning on May 31st, before sunrise, at the lowest temperature reading for the day. 
+
+It may be useful to identify whether there is a pattern between the times of day at which the peaks occur: 
+- Are they mostly in the mornings, afternoons, or evenings? 
+- What is their relationship to temperature and/or sunlight? For instance, peaks during low temperatures may indicate a stress on heating, while peaks during high temperatures indicate stress on load due to AC systems. This may provide a good indicator for what system should be investigated for potential inefficiencies.
+- Did anything unusual occur on those days (increased production, failure of a particular system, large purchase of computers, etc.)
+
+![top one](img/fourteen.png)
+
+##Page 15
+###Extreme Days
+
+The three plots on this page show:
+
+1) the average daily profile for the building
+2) the day registering the highest total energy consumption out of the year
+3) the day registering the lowest total energy consumption out of the year
+
+##Page 16
+###Raw Data
+
+Temperature Over Time: show daily temperatures over the course of the year, including imputed values (marked in red).
+
+Energy usage over time: annual energy usage in kwHs; the red and black dotted lines represent the 5th and 95th percentiles, respectively
+
+Energy usage in the frequency domain: we transform the energy signal into the frequency domain via the Discrete Fourier Transform. This information is used in our internal analysis, and may safely be skipped if not already familiar with the mathematics behind it.
