@@ -73,7 +73,9 @@ We use the position of the sun as a proxy for the amount of sunlight hitting a b
 Depending on operating schedules as well as architectural features and location, there may or may not be a relationship between energy consumption and sunlight. We can identify three different cases:
 
 1) non-stop, on a 24-hour schedule (gas stations, convenience stores)
+
 2) 9-5 schedule (office buildings, dentists)
+
 3) Open during evenings only (bars, nightclubs) 
 
 
@@ -151,7 +153,9 @@ It may be useful to identify whether there is a pattern between the times of day
 The three plots on this page show:
 
 1) the average daily profile for the building
+
 2) the day registering the highest total energy consumption out of the year
+
 3) the day registering the lowest total energy consumption out of the year
 
 ##Page 16
