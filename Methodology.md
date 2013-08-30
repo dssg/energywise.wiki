@@ -9,10 +9,12 @@ The following report shows a detailed analysis of the energy consumption for a b
 ###Average Behaviour  
 
 *Average Day* This plot shows the hourly energy usage, averaged over the year (blue). Typically, average hourly consumption during the week (green) is much higher than hourly consumption during the weekend (red). The vertical error bars represent the one standard deviation. 
-`![Daily average behaviour](img/two.png)`
+
+![Daily average behaviour](img/two.png)
 
 Average Week This plot shows the daily energy usage profile, averaged over the year. 
-`![Weekly average behaviour](img/two2.png)`
+
+![Weekly average behaviour](img/two2.png)
 
 ##Page 3
 ###Types of Days
@@ -20,7 +22,8 @@ Average Week This plot shows the daily energy usage profile, averaged over the y
 We use a machine learning algorithm known as  k-means (http://en.wikipedia.org/wiki/K-means) to identify and profile the most commonly occurring patterns in daily energy consumption. For example, in the figures to the right, we identify three types of days: 77 days out of the year have a profile similar to the blue line, showing little variation in energy consumption; 167 days have a profile similar to the green line, with a significantly higher energy consumption from 4am – 5pm; the remaining 122 days of the year (red) show a very similar peak. 
 
 The figure on the bottom shows the days during the year on which these occur. It can be observed seen that there is a clear cyclical pattern between the blue, versus the green and red days. This may indicate scheduling effects (for instance, weekends versus weekdays may have different profiles). We also notice that the red lines with increasing energy consumption tend to only occur during the summer months, from May to September.
-`![Types of days](img/three.png)`
+
+![Types of days](img/three.png)
 
 ##Page 4
 ###Effect of Schedule
@@ -38,7 +41,8 @@ As seen in the figure on the right, the box plot consists of various components.
 *Upper quartile* Seventy-five percent of the scores fall below the upper quartile.
 
 *Lower quartile* Twenty-five percent of scores fall below the lower quartile.
-`![Schedule box plots](img/four.png)`
+
+![Schedule box plots](img/four.png)
 
 ##Page 5
 ###Energy Usage vs Temperature 
@@ -50,13 +54,16 @@ Plot on Right: Average daily energy consumption vs. average daily temperature qu
 *Possible relationship and interpretations*:
 
 - *‘V’ shape* is a common occurrence in literature, meaning that the building is highly sensitive to temperature. At low temperatures, a significantly higher amount of energy is used to heat up the building; similarly, as temperatures rise, energy must be used to cool down the building
-`![v shape](img/five.png)`
+
+![v shape](img/five.png)
 
 - *Lack of a clearly defined structure* indicates that the building has a high variation in heating and cooling systems at every temperature. This may be an indicator that 1) there are inefficiencies in how the heating and cooling systems are used, and/or both may be on at the same time, or 2) the building is insensitive to outside temperature, either because of a constant outside temperature, a large thermal mass, or if temperature management is not a concern (for example, in some warehouses and storage facilities).
-`![no structure](img/five2.png)`
+
+![no structure](img/five2.png)
 
 - *Flat structure at low temperatures* usually indicates natural gas heating, when only the baseline load is maintained.
-`![inverted L](img/five3.png)`
+
+![inverted L](img/five3.png)
 
 ##Page 5
 ###Energy Usage vs Sunlight
@@ -143,17 +150,15 @@ It may be useful to identify whether there is a pattern between the times of day
 
 The three plots on this page show:
 
-1) the average daily profile for the building
-
-2) the day registering the highest total energy consumption out of the year
-
-3) the day registering the lowest total energy consumption out of the year
+1. the average daily profile for the building
+2. the day registering the highest total energy consumption out of the year
+3. the day registering the lowest total energy consumption out of the year
 
 ##Page 16
 ###Raw Data
 
 Temperature Over Time: show daily temperatures over the course of the year, including imputed values (marked in red).
 
-Energy usage over time: annual energy usage in kwHs; the red and black dotted lines represent the 5th and 95th percentiles, respectively
+Energy usage over time: annual energy usage in kWhs; the red and black dotted lines represent the 5th and 95th percentiles, respectively
 
 Energy usage in the frequency domain: we transform the energy signal into the frequency domain via the Discrete Fourier Transform. This information is used in our internal analysis, and may safely be skipped if not already familiar with the mathematics behind it.
