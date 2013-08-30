@@ -10,3 +10,4 @@ The following report shows a detailed analysis of the energy consumption for a b
 
 Average Day This plot shows the hourly energy usage, averaged over the year (blue). Typically, average hourly consumption during the week (green) is much higher than hourly consumption during the weekend (red). The vertical error bars represent the one standard deviation. 
 
+![Average behaviour](https://github.com/dssg/energywise/tree/master/img/two.png)
