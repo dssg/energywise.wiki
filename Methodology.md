@@ -9,9 +9,11 @@ The following report shows a detailed analysis of the energy consumption for a b
 ###Average Behaviour  
 
 *Average Day* This plot shows the hourly energy usage, averaged over the year (blue). Typically, average hourly consumption during the week (green) is much higher than hourly consumption during the weekend (red). The vertical error bars represent the one standard deviation. 
+
 ![Daily average behaviour](img/two.png)
 
 Average Week This plot shows the daily energy usage profile, averaged over the year. 
+
 ![Weekly average behaviour](img/two2.png)
 
 ##Page 3
@@ -20,6 +22,7 @@ Average Week This plot shows the daily energy usage profile, averaged over the y
 We use a machine learning algorithm known as  k-means (http://en.wikipedia.org/wiki/K-means) to identify and profile the most commonly occurring patterns in daily energy consumption. For example, in the figures to the right, we identify three types of days: 77 days out of the year have a profile similar to the blue line, showing little variation in energy consumption; 167 days have a profile similar to the green line, with a significantly higher energy consumption from 4am – 5pm; the remaining 122 days of the year (red) show a very similar peak. 
 
 The figure on the bottom shows the days during the year on which these occur. It can be observed seen that there is a clear cyclical pattern between the blue, versus the green and red days. This may indicate scheduling effects (for instance, weekends versus weekdays may have different profiles). We also notice that the red lines with increasing energy consumption tend to only occur during the summer months, from May to September.
+
 ![Types of days](img/three.png)
 
 ##Page 4
@@ -38,6 +41,7 @@ As seen in the figure on the right, the box plot consists of various components.
 *Upper quartile* Seventy-five percent of the scores fall below the upper quartile.
 
 *Lower quartile* Twenty-five percent of scores fall below the lower quartile.
+
 ![Schedule box plots](img/four.png)
 
 ##Page 5
@@ -50,12 +54,15 @@ Plot on Right: Average daily energy consumption vs. average daily temperature qu
 *Possible relationship and interpretations*:
 
 - *‘V’ shape* is a common occurrence in literature, meaning that the building is highly sensitive to temperature. At low temperatures, a significantly higher amount of energy is used to heat up the building; similarly, as temperatures rise, energy must be used to cool down the building
+
 ![v shape](img/five.png)
 
 - *Lack of a clearly defined structure* indicates that the building has a high variation in heating and cooling systems at every temperature. This may be an indicator that 1) there are inefficiencies in how the heating and cooling systems are used, and/or both may be on at the same time, or 2) the building is insensitive to outside temperature, either because of a constant outside temperature, a large thermal mass, or if temperature management is not a concern (for example, in some warehouses and storage facilities).
+
 ![no structure](img/five2.png)
 
 - *Flat structure at low temperatures* usually indicates natural gas heating, when only the baseline load is maintained.
+
 ![inverted L](img/five3.png)
 
 ##Page 5
@@ -77,9 +84,11 @@ Plot on Right: Average daily energy consumption vs. average daily amount of sunl
 *Possible relationship and interpretations*:
 
 - *Flat structure* indicates that the building does not rely on natural sunlight for lighting and/or heating. This may due to architectural features, size of the building (larger buildings or high rises with little access to natural sunlight will depend more on artificial lighting throughout the day)
+
 ![No sun](img/five4.png)
 
 - *Positive linear relationship* typically occurs when buildings have access to natural light, and/or their schedules correspond to peak hours of natural sunlight. For example, in the plot to the right, we observe two distinct patterns– a flat line along the x-axis, as well as a a strong positive linear relationship. The two patterns may illustrate the effects of seasonality, as the amount of overall sunlight during winter and summer months varies significantly. Before sunrise, a baseline load is observed typically representing systems that are never turned off. After the sun rises, we see a consistent increase in energy consumption, which may be indicative of a daily schedule when operations begin, and continue into the evening, when lights also need to be turned on
+
 ![Sun](img/five5.png)
 
 It is important to note that the relationship that may be evident between temperature and sunlight is not necessarily one of causation, but may simply be of correlation. That is, amount of sunlight and/or fluctuations in temperature may often be correlated with increases in energy consumption; however, we are not able to declare causation in all cases. 
@@ -92,4 +101,14 @@ We identify the top six instances which register the highest hourly jump (increa
 In the example on the right, we see that the spike identified occurred between 9 and 10 pm on 2/27/2011. 
 
 It may be useful to observe whether there is a tendency for spikes to occur at a certain time of the day, or be associated with sunlight and/or temperature.
+
 ![Spikes](img/six.png)
+
+##Page 7
+###Distributions of Load Fluctuations
+
+A heat map representing the distributions of changes in energy consumption by hour of the day. Mathematically, this represents the first derivative, or the change in energy consumption from hour to hour. The color represents the density of the plots; the length of the bar gives an indication of the approximate variation registered for each hour. For example, if we observe many fluctuations of a particular magnitude, they would be indicated by a red color. Lower frequencies are represented by blue. Points below the line represent negative changes (decreases in energy consumption); points above the line represent positive changes (increases in energy consumption).
+
+In the figure to the right, we observe significantly less variation after 3pm, indicating that the building may be winding down operations. The largest increases in hourly energy consumption are registered at 12-2am. We can also observe trending behaviour spanning multiple hours. For example, mornings typically register an increase in load, reflecting the increase in energy needed to maintain daily activities. 
+
+![Load](img/seven.png)
