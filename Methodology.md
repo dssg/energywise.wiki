@@ -38,4 +38,58 @@ As seen in the figure on the right, the box plot consists of various components.
 *Upper quartile* Seventy-five percent of the scores fall below the upper quartile.
 
 *Lower quartile* Twenty-five percent of scores fall below the lower quartile.
-[Schedule box plots](img/four.png)
+![Schedule box plots](img/four.png)
+
+##Page 5
+###Energy Usage vs Temperature 
+
+Plot on Left: Energy consumption vs. hourly temperature queried from the nearest weather station (Weather data courtesy of Underground, http://www.wunderground.com/). 
+
+Plot on Right: Average daily energy consumption vs. average daily temperature queried from the nearest weather station.
+
+*Possible relationship and interpretations*:
+
+- *‘V’ shape* is a common occurrence in literature, meaning that the building is highly sensitive to temperature. At low temperatures, a significantly higher amount of energy is used to heat up the building; similarly, as temperatures rise, energy must be used to cool down the building
+![v shape](img/five.png)
+
+- *Lack of a clearly defined structure* indicates that the building has a high variation in heating and cooling systems at every temperature. This may be an indicator that 1) there are inefficiencies in how the heating and cooling systems are used, and/or both may be on at the same time, or 2) the building is insensitive to outside temperature, either because of a constant outside temperature, a large thermal mass, or if temperature management is not a concern (for example, in some warehouses and storage facilities).
+![no structure](img/five2.png)
+
+- *Flat structure at low temperatures* usually indicates natural gas heating, when only the baseline load is maintained.
+![inverted L](img/five3.png)
+
+##Page 5
+###Energy Usage vs Sunlight
+
+We use the position of the sun as a proxy for the amount of sunlight hitting a building. Using the address of the building, we calculate the latitude and longitude, which is then used to infer the altitude, or position of the sun in the sky at each hour throughout each the day. 
+
+Depending on operating schedules as well as architectural features and location, there may or may not be a relationship between energy consumption and sunlight. We can identify three different cases:
+
+1) non-stop, on a 24-hour schedule (gas stations, convenience stores)
+2) 9-5 schedule (office buildings, dentists)
+3) Open during evenings only (bars, nightclubs) 
+
+
+Plot on Left: Heat map of hourly energy consumption vs. amount of sunlight during the day
+
+Plot on Right: Average daily energy consumption vs. average daily amount of sunlight 
+
+*Possible relationship and interpretations*:
+
+- *Flat structure* indicates that the building does not rely on natural sunlight for lighting and/or heating. This may due to architectural features, size of the building (larger buildings or high rises with little access to natural sunlight will depend more on artificial lighting throughout the day)
+![No sun](img/five4.png)
+
+- *Positive linear relationship* typically occurs when buildings have access to natural light, and/or their schedules correspond to peak hours of natural sunlight. For example, in the plot to the right, we observe two distinct patterns– a flat line along the x-axis, as well as a a strong positive linear relationship. The two patterns may illustrate the effects of seasonality, as the amount of overall sunlight during winter and summer months varies significantly. Before sunrise, a baseline load is observed typically representing systems that are never turned off. After the sun rises, we see a consistent increase in energy consumption, which may be indicative of a daily schedule when operations begin, and continue into the evening, when lights also need to be turned on
+![Sun](img/five5.png)
+
+It is important to note that the relationship that may be evident between temperature and sunlight is not necessarily one of causation, but may simply be of correlation. That is, amount of sunlight and/or fluctuations in temperature may often be correlated with increases in energy consumption; however, we are not able to declare causation in all cases. 
+
+##Page 6
+###Spikes 
+
+We identify the top six instances which register the highest hourly jump (increase) in energy consumption. Mathematically, this is equivalent to calculating the discrete first derivative for hourly energy consumption. 
+
+In the example on the right, we see that the spike identified occurred between 9 and 10 pm on 2/27/2011. 
+
+It may be useful to observe whether there is a tendency for spikes to occur at a certain time of the day, or be associated with sunlight and/or temperature.
+![Spikes](img/six.png)
