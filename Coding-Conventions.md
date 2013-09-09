@@ -51,7 +51,7 @@ A "Building Record" is a dictionary with the following keys:
 * "naics": the NAICS code.(int) (Note: in previous versions, this was "sic", and corresponded with the SIC code of the building.)
 * "btype": A description of the building's type, for example "Refrigerated Warehouse." (string)
 * "times": The time stamps for which we have data for this building.
-           Each entry is a Unix timestamp (number of seconds since epoch) in the UTC timezone.  (1-dimensional array of floats)
+           Each entry is a datetime object. (1-dimensional array of datetimes)
 * "temps": A tuple (pair).
            First: The temperatures in degrees Fahrenheit, in the same order as Times. (1-dimensional array of floats)
            Second: Flags indicating which temperatures are original data (as opposed to imputed). (1-dimensional array of booleans)
