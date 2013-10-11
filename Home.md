@@ -1,8 +1,10 @@
+[<img src="http://dssg.io/img/partners/lbnl.png" width="200">](http://www.lbl.gov/)
+[![Agentis](https://github.com/dssg/energywise/wiki/img/agentis.png)](http://agentisenergy.com/)
+
+
 **Energywise** is an analytics tool to make commercial building more energy efficient.
 
-This project of the 2013 [Data Science for Social Good](http://www.dssg.io) fellowship, in partnership with [Lawrence Berkeley National Laboratory](www.lbl.gov).
-
-![LBNL](http://dssg.io/img/partners/lbnl.png)
+This project of the 2013 [Data Science for Social Good](http://www.dssg.io) fellowship, in partnership with [Lawrence Berkeley National Laboratory](www.lbl.gov) and [Agentis Energy](http://agentisenergy.com/).
 
 Everyone wants to be more energy efficient, but it's hard to know how buildings actually use energy. If you own a building, how much will you save by shutting off half your elevators on weekends? How much will you save due to AC costs by switching from sliding to revolving doors? 
 
