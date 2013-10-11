@@ -27,7 +27,7 @@ So each *building record* is a dictionary that contains keys for building type (
 
 ### State of Illinois Department of Corrections data
 
-<img src="img/doc.png" align=left width=150>
+<img src="img/doc.png" align=left width=300>
 
 Once our tool was built, we used it in a case study with additional building energy use data. The [State of Illinois](http://www.illinois.gov/) is looking for ways to improve their efficiency in energy usage. So we worked with the [Department of Corrections](http://www2.illinois.gov/idoc), who provided us with interval data for several of Illinois' prisons. We used Energywise to investigate the energy savings potential of these buildings.
 
