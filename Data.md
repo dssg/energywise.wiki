@@ -6,6 +6,7 @@ Agentis energy supplied us with anonymized interval data they purchased from a u
 
 ### Agentis data
 ![Agentis](img/agentis.png)
+
 [Agentis energy](http://agentisenergy.com/) is a company that provides utilities with a software platform for their business customers. They use analytics and software to improve costumer satisfaction and efficiency in commercial buildings.
 
 With their kind support, we received **hourly meter data** (electricity usage in kWh) for roughly 7,000 buildings. Agentis also gave us the [NAICS](http://en.wikipedia.org/wiki/NAICS) code and business type for each building. We used this data to develop our tool. Because the data was anonymized, and we didn't know the location of these buildings, Agentis provided us with the associated **temperatures** for the same time series.
@@ -25,10 +26,11 @@ Depending on the utility that provides the information, the data usually comes i
 So each *building record* is a dictionary that contains keys for building type (single value), NAICS code (single value), temperatures, kWhs and times, and more fields could be added. The times is a [numpy array](http://docs.scipy.org/doc/numpy/reference/generated/numpy.array.html) with datetime objects. The temperatures and the kWhs are masked numpy arrays with the value corresponding to each of the times (we mask them to know when we had the value and when we inputted it). If a developer has further information relevant to the study of a buildings' energy consumption, the building record can easily be expanded to include it.
 
 ### State of Illinois Department of Corrections data
+
+![DOC](img/doc.png)
+
 Once our tool was built, we used it in a case study with additional building energy use data. The State of Illinois is looking for ways to improve their efficiency in energy usage. So we worked with the Department of Corrections, who provided us with interval data for several of Illinois' prisons. We used Energywise to investigate the energy savings potential of these buildings.
 
 These facilities proved to be ideal for a case study for two  reasons. First, each facility is very similar in footprint and purpose, making it easy to compare apples to apples. Second, as correctional facilities, engineers have nearly total control over the electrical systems (as opposed to office buildings, where individual employees may set individual schedules and temperature preferences). 
 
 The report performed on this case study is to be presented to Illinois Correctional Facilities. We would like to thank them for their data and for their interest in becoming more energy efficient. 
-
-![DOC](img/doc.png)
