@@ -4,7 +4,7 @@ To develop this tool, then, we needed real building data. There are two ways to 
 
 Agentis energy supplied us with anonymized interval data they purchased from a utility company.
 
-### Agentis data
+### Building interval data from Agentis
 [![Agentis](img/agentis.png)](http://agentisenergy.com/)
 
 [Agentis energy](http://agentisenergy.com/) is a company that provides utilities with a software platform for their business customers. They use analytics and software to improve costumer satisfaction and efficiency in commercial buildings.
@@ -25,9 +25,9 @@ Depending on the utility that provides the information, the data usually comes i
 
 So each *building record* is a dictionary that contains keys for building type (single value), NAICS code (single value), temperatures, kWhs and times, and more fields could be added. The times is a [numpy array](http://docs.scipy.org/doc/numpy/reference/generated/numpy.array.html) with datetime objects. The temperatures and the kWhs are masked numpy arrays with the value corresponding to each of the times (we mask them to know when we had the value and when we inputted it). If a developer has further information relevant to the study of a buildings' energy consumption, the building record can easily be expanded to include it.
 
-### State of Illinois Department of Corrections data
+### Building interval data from the State of Illinois Prisons
 
-<img src="img/doc.png" align=left width=350>
+[<img src="img/doc.png" align=left width=350>](http://www2.illinois.gov/idoc)
 
 Once our tool was built, we used it in a case study with additional building energy use data. The [State of Illinois](http://www.illinois.gov/) is looking for ways to improve their efficiency in energy usage. So we worked with the [Department of Corrections](http://www2.illinois.gov/idoc), who provided us with interval data for several of Illinois' prisons. We used Energywise to investigate the energy savings potential of these buildings.
 
