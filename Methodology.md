@@ -8,11 +8,13 @@ The following report shows a detailed analysis of the energy consumption for a b
 
 ###Average Behaviour  
 
-*Average Day* This plot shows the hourly energy usage, averaged over the year (blue). Typically, average hourly consumption during the week (green) is much higher than hourly consumption during the weekend (red). The vertical error bars represent the one standard deviation. 
+*Average Day* 
+This plot shows the hourly energy usage, averaged over the year (blue). Typically, average hourly consumption during the week (green) is much higher than hourly consumption during the weekend (red). The vertical error bars represent the one standard deviation. 
 
 ![Daily average behaviour](img/two.png)
 
-Average Week This plot shows the daily energy usage profile, averaged over the year. 
+*Average Week*
+This plot shows the daily energy usage profile, averaged over the year. 
 
 ![Weekly average behaviour](img/two2.png)
 
