@@ -16,7 +16,7 @@ The heart of the matter is that *buildings use too much energy*. Some fun facts:
 
 US needs to lower energy consumption and their carbon footprint as part of international agreements. States are then required by federal law to reduce energy consumption. On one side you have public policy makers worried about lowering overall energy consumption.  On the other, building managers are only concerned with lowering their bills. 
 
-# Predicting energy savings is hard
+### Predicting energy savings is hard
 We need building managers to retrofit their buildings. That is to say we want them to invest in upgrading their features and technology to lower their emissions. No investment in energy efficiency measures will be done by investors unless they can know how long it will take for these to pay off. 
 
 Currently there are two main ways to predicting energy savings:
@@ -25,7 +25,7 @@ Currently there are two main ways to predicting energy savings:
 
 The first one is both expensive and time intensive. The second, completely unfeasible.
 
-# A better way: energy analytics tool
+### A better way: energywise, an energy analytics tool
 Our goal during this project was to provide a tool for building managers to better *know where to look* for energy savings. The tool consumes a building's energy dates and profiles its energy consumption. 
 
 Whenever a building is doing a fairly good job in their electric use, our report does not yields too much information. When, on the other hand, a building is performing very oddly and erratically, our tool shows you exactly where to look.
