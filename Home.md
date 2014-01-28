@@ -12,8 +12,8 @@ Typically these questions are answered by hiring experts to walk through your bu
 
 Our tool instead **analyzes a building's energy data** to answer these questions. It illuminates the relationship between a building's systems and its energy usage, allowing building owners to spot opportunities for retrofits and behavior change that can cut down on their energy consumption and save money.
 
-* [Problem](./wiki/Problem): reducing commercial building's energy use
-* [Data](./wiki/Data): building energy interval data
-* [Methodology](./wiki/Methodology): how the tool works - exploratory data analysis, outlier detection, anomally detection, peak prediction
+* [Problem](./Problem): reducing commercial building's energy use
+* [Data](./Data): building energy interval data
+* [Methodology](./Methodology): how the tool works - exploratory data analysis, outlier detection, anomally detection, peak prediction
 * Results
-* [Coding conventions](./wiki/Coding-Conventions): how we wrote our code
+* [Coding conventions](./Coding-Conventions): how we wrote our code
