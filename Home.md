@@ -1,4 +1,4 @@
-[<img src="http://dssg.io/img/partners/lbnl.png" width="200">](http://www.lbl.gov/)
+[<img src="https://dssg.uchicago.edu/wp-content/uploads/2015/10/lbnl.png" width="200">](http://www.lbl.gov/)
 [![Agentis](https://github.com/dssg/energywise/wiki/img/agentis.png)](http://agentisenergy.com/)
 
 
